@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fintech - visão geral das finanças pessoais: saldo, receitas, gastos, dívidas e metas.">
+  <title>Fintech | Visão geral</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-100 font-sans text-slate-700 antialiased">
+
+  <div class="min-h-screen lg:flex">
+
+    <!-- ===================== MENU LATERAL (vira barra superior no celular) ===================== -->
+    <aside class="border-b border-slate-200 bg-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-64 lg:shrink-0 lg:flex-col lg:border-r lg:border-b-0">
+
+      <div class="flex items-center justify-between px-4 pt-4 pb-3 sm:px-6 lg:px-6 lg:pt-7 lg:pb-8">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="img/logo.svg" alt="" class="size-9">
+          <span class="text-xl font-bold tracking-tight text-slate-900">Fintech</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-slate-500 hover:bg-slate-100 hover:text-slate-900 lg:hidden">
+          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg>
+          Sair
+        </a>
+      </div>
+
+      <nav aria-label="Menu principal" class="px-4 pb-3 sm:px-6 lg:flex-1 lg:px-4 lg:pb-0">
+        <ul class="menu-rolagem flex gap-2 overflow-x-auto lg:flex-col lg:gap-1 lg:overflow-visible">
+          <li>
+            <a href="#" aria-current="page" class="flex items-center gap-3 rounded-xl bg-marca-50 px-3.5 py-2.5 text-sm font-semibold whitespace-nowrap text-marca-700">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+              Visão geral
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium whitespace-nowrap text-slate-500 hover:bg-slate-100 hover:text-slate-900">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+              Metas
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium whitespace-nowrap text-slate-500 hover:bg-slate-100 hover:text-slate-900">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+              Receitas
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium whitespace-nowrap text-slate-500 hover:bg-slate-100 hover:text-slate-900">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline><polyline points="16 17 22 17 22 11"></polyline></svg>
+              Gastos
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium whitespace-nowrap text-slate-500 hover:bg-slate-100 hover:text-slate-900">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg>
+              Dívidas
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium whitespace-nowrap text-slate-500 hover:bg-slate-100 hover:text-slate-900">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>
+              Investimentos
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="hidden border-t border-slate-200 p-4 lg:block">
+        <div class="flex items-center gap-3 px-2 pb-3">
+          <span class="grid size-10 place-items-center rounded-full bg-marca-100 text-sm font-bold text-marca-700">D</span>
+          <div class="min-w-0">
+            <p class="truncate text-sm font-semibold text-slate-900">Douglas</p>
+            <p class="truncate text-xs text-slate-500">Minha conta</p>
+          </div>
+        </div>
+        <a href="#" class="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-slate-500 hover:bg-slate-100 hover:text-slate-900">
+          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg>
+          Sair
+        </a>
+      </div>
+    </aside>
+
+    <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+    <main class="min-w-0 flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
+      <div class="mx-auto max-w-6xl">
+
+        <!-- Cabeçalho: saudação + ação principal -->
+        <header class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-sm font-medium text-marca-600">Outubro de 2026</p>
+            <h1 class="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Olá, Douglas</h1>
+            <p class="mt-1 text-sm text-slate-500">Seu saldo cresceu <strong class="valor font-semibold text-receita">R$ 3.800,00</strong> neste mês.</p>
+          </div>
+          <a href="#" class="inline-flex items-center justify-center gap-2 rounded-xl bg-marca-600 px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-marca-600/30 hover:bg-marca-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-marca-600">
+            <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            Nova transação
+          </a>
+        </header>
+
+        <!-- Resumo do mês -->
+        <section aria-labelledby="titulo-resumo" class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 xl:grid-cols-5">
+          <h2 id="titulo-resumo" class="sr-only">Resumo do mês</h2>
+
+          <!-- Destaque: saldo -->
+          <article class="cartao-saldo col-span-2 flex flex-col justify-between rounded-2xl bg-marca-950 p-5 text-white sm:col-span-3 sm:p-6 xl:col-span-2">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-medium text-marca-200">Saldo disponível</h3>
+              <span class="grid size-10 place-items-center rounded-xl bg-white/10 text-white"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg></span>
+            </div>
+            <p class="valor mt-4 text-3xl font-bold sm:text-4xl">R$ 12.450,00</p>
+            <p class="mt-3 inline-flex w-fit items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-marca-100">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              <span><span class="valor">+ R$ 3.800,00</span> em outubro</span>
+            </p>
+          </article>
+
+          <article class="cartao rounded-2xl bg-white p-4 ring-1 ring-slate-200 sm:p-5">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-sm font-medium text-slate-500">Receitas do mês</h3>
+              <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-receita-suave text-receita"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span>
+            </div>
+            <p class="valor mt-3 text-lg font-bold text-slate-900 sm:text-2xl">R$ 6.800,00</p>
+            <p class="mt-1 text-xs text-slate-500">Salário e freelance</p>
+          </article>
+
+          <article class="cartao rounded-2xl bg-white p-4 ring-1 ring-slate-200 sm:p-5">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-sm font-medium text-slate-500">Gastos do mês</h3>
+              <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-gasto-suave text-gasto"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></span>
+            </div>
+            <p class="valor mt-3 text-lg font-bold text-slate-900 sm:text-2xl">R$ 3.000,00</p>
+            <p class="mt-1 text-xs text-slate-500">Em 5 categorias</p>
+          </article>
+
+          <article class="cartao col-span-2 rounded-2xl bg-white p-4 ring-1 ring-slate-200 sm:col-span-1 sm:p-5">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-sm font-medium text-slate-500">Dívidas em aberto</h3>
+              <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-divida-suave text-divida"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path><path d="M12 17.5v-11"></path></svg></span>
+            </div>
+            <p class="valor mt-3 text-lg font-bold text-slate-900 sm:text-2xl">R$ 4.320,00</p>
+            <p class="mt-1 text-xs text-slate-500">Cartão e empréstimo</p>
+          </article>
+        </section>
+
+        <!-- Gráficos -->
+        <section class="mt-4 grid gap-4 sm:mt-6 xl:grid-cols-3">
+
+          <!-- Evolução do saldo -->
+          <article aria-labelledby="titulo-evolucao" class="cartao rounded-2xl bg-white p-5 ring-1 ring-slate-200 sm:p-6 xl:col-span-2">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2 id="titulo-evolucao" class="text-base font-semibold text-slate-900">Evolução do saldo</h2>
+                <p class="text-sm text-slate-500">Maio a outubro de 2026</p>
+              </div>
+              <p class="inline-flex items-center gap-1.5 rounded-full bg-receita-suave px-3 py-1 text-xs font-semibold text-receita">
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                <span><span class="valor">+ R$ 7.250,00</span> desde maio</span>
+              </p>
+            </div>
+
+            <figure class="mt-6">
+              <div class="relative">
+                <svg class="grafico-linha block h-auto w-full" viewBox="0 0 600 220" role="img" aria-labelledby="desc-evolucao">
+                  <defs>
+                    <linearGradient id="preenchimento-saldo" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#5a4bdb" stop-opacity="0.22"/>
+                      <stop offset="100%" stop-color="#5a4bdb" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- linhas de grade: R$ 5 mil, 8 mil e 11 mil -->
+                  <line class="grade" x1="0" y1="171.1" x2="600" y2="171.1"/>
+                  <line class="grade" x1="0" y1="114.4" x2="600" y2="114.4"/>
+                  <line class="grade" x1="0" y1="57.8" x2="600" y2="57.8"/>
+                  <!-- dados: mai 5.200 | jun 6.100 | jul 5.700 | ago 7.400 | set 8.650 | out 12.450 -->
+                  <path class="area" d="M50 167.3 L150 150.3 L250 157.9 L350 125.8 L450 102.2 L550 30.4 L550 220 L50 220 Z"/>
+                  <polyline class="linha" points="50,167.3 150,150.3 250,157.9 350,125.8 450,102.2 550,30.4"/>
+                  <circle class="ponto" cx="50" cy="167.3" r="5"/>
+                  <circle class="ponto" cx="150" cy="150.3" r="5"/>
+                  <circle class="ponto" cx="250" cy="157.9" r="5"/>
+                  <circle class="ponto" cx="350" cy="125.8" r="5"/>
+                  <circle class="ponto" cx="450" cy="102.2" r="5"/>
+                  <circle class="halo" cx="550" cy="30.4" r="16"/>
+                  <circle class="ponto-atual" cx="550" cy="30.4" r="7"/>
+                </svg>
+                <span class="valor absolute top-[13.8%] left-[91.7%] -translate-x-full -translate-y-1/2 pr-5 text-xs font-semibold whitespace-nowrap text-marca-700 sm:text-sm">R$ 12.450,00</span>
+              </div>
+              <div class="mt-2 grid grid-cols-6 text-center text-xs font-medium text-slate-400">
+                <span>mai</span><span>jun</span><span>jul</span><span>ago</span><span>set</span><span class="text-marca-700">out</span>
+              </div>
+              <figcaption id="desc-evolucao" class="sr-only">
+                Saldo no fim de cada mês: maio R$ 5.200,00; junho R$ 6.100,00; julho R$ 5.700,00;
+                agosto R$ 7.400,00; setembro R$ 8.650,00; outubro R$ 12.450,00.
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- Gastos por categoria -->
+          <article aria-labelledby="titulo-categorias" class="cartao rounded-2xl bg-white p-5 ring-1 ring-slate-200 sm:p-6">
+            <h2 id="titulo-categorias" class="text-base font-semibold text-slate-900">Gastos por categoria</h2>
+            <p class="text-sm text-slate-500">Outubro de 2026</p>
+
+            <div class="mt-6 flex flex-col items-center gap-6 sm:flex-row xl:flex-col">
+              <div class="grafico-rosca grid size-40 shrink-0 place-items-center rounded-full" role="img" aria-label="Gráfico de rosca: Moradia 55%, Alimentação 23%, Transporte 11%, Lazer 7%, Saúde 4%">
+                <div class="grid size-26 place-items-center rounded-full bg-white text-center">
+                  <div>
+                    <p class="text-xs text-slate-500">Total</p>
+                    <p class="valor text-sm font-bold text-slate-900">R$ 3.000,00</p>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="w-full space-y-3 text-sm">
+                <li class="flex items-center justify-between gap-3">
+                  <span class="flex items-center gap-2.5"><span class="cat-moradia size-2.5 rounded-full"></span>Moradia</span>
+                  <span class="valor text-slate-500"><span class="font-semibold text-slate-900">R$ 1.650,00</span> · 55%</span>
+                </li>
+                <li class="flex items-center justify-between gap-3">
+                  <span class="flex items-center gap-2.5"><span class="cat-alimentacao size-2.5 rounded-full"></span>Alimentação</span>
+                  <span class="valor text-slate-500"><span class="font-semibold text-slate-900">R$ 690,00</span> · 23%</span>
+                </li>
+                <li class="flex items-center justify-between gap-3">
+                  <span class="flex items-center gap-2.5"><span class="cat-transporte size-2.5 rounded-full"></span>Transporte</span>
+                  <span class="valor text-slate-500"><span class="font-semibold text-slate-900">R$ 330,00</span> · 11%</span>
+                </li>
+                <li class="flex items-center justify-between gap-3">
+                  <span class="flex items-center gap-2.5"><span class="cat-lazer size-2.5 rounded-full"></span>Lazer</span>
+                  <span class="valor text-slate-500"><span class="font-semibold text-slate-900">R$ 210,00</span> · 7%</span>
+                </li>
+                <li class="flex items-center justify-between gap-3">
+                  <span class="flex items-center gap-2.5"><span class="cat-saude size-2.5 rounded-full"></span>Saúde</span>
+                  <span class="valor text-slate-500"><span class="font-semibold text-slate-900">R$ 120,00</span> · 4%</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </section>
+
+        <!-- Metas -->
+        <section aria-labelledby="titulo-metas" class="cartao mt-4 rounded-2xl bg-white p-5 ring-1 ring-slate-200 sm:mt-6 sm:p-6">
+          <div class="flex items-center justify-between gap-3">
+            <div>
+              <h2 id="titulo-metas" class="text-base font-semibold text-slate-900">Metas</h2>
+              <p class="text-sm text-slate-500">3 metas em andamento</p>
+            </div>
+            <a href="#" class="rounded-lg px-3 py-1.5 text-sm font-semibold text-marca-600 hover:bg-marca-50">Ver todas</a>
+          </div>
+
+          <ul class="mt-5 grid gap-4 xl:grid-cols-3 xl:gap-6">
+            <li class="rounded-xl bg-slate-50 p-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-marca-100 text-marca-700"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5z"></path><path d="M2 9v1c0 1.1.9 2 2 2h1"></path><path d="M16 11h.01"></path></svg></span>
+                  <div>
+                    <h3 class="text-sm font-semibold text-slate-900">Reserva de emergência</h3>
+                    <p class="text-xs text-slate-500">Até dez/2026</p>
+                  </div>
+                </div>
+                <span class="valor text-sm font-bold text-marca-700">62%</span>
+              </div>
+              <div class="mt-4 h-2.5 rounded-full bg-slate-200" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62" aria-label="Reserva de emergência">
+                <div class="h-full w-[62%] rounded-full bg-marca-600"></div>
+              </div>
+              <p class="valor mt-2 text-xs text-slate-500"><span class="font-semibold text-slate-900">R$ 6.200,00</span> de R$ 10.000,00</p>
+            </li>
+
+            <li class="rounded-xl bg-slate-50 p-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-marca-100 text-marca-700"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg></span>
+                  <div>
+                    <h3 class="text-sm font-semibold text-slate-900">Quitar cartão de crédito</h3>
+                    <p class="text-xs text-slate-500">Até jan/2027</p>
+                  </div>
+                </div>
+                <span class="valor text-sm font-bold text-marca-700">40%</span>
+              </div>
+              <div class="mt-4 h-2.5 rounded-full bg-slate-200" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" aria-label="Quitar cartão de crédito">
+                <div class="h-full w-[40%] rounded-full bg-marca-600"></div>
+              </div>
+              <p class="valor mt-2 text-xs text-slate-500"><span class="font-semibold text-slate-900">R$ 1.800,00</span> de R$ 4.500,00</p>
+            </li>
+
+            <li class="rounded-xl bg-slate-50 p-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-marca-100 text-marca-700"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span>
+                  <div>
+                    <h3 class="text-sm font-semibold text-slate-900">Viagem de férias</h3>
+                    <p class="text-xs text-slate-500">Até jul/2027</p>
+                  </div>
+                </div>
+                <span class="valor text-sm font-bold text-marca-700">30%</span>
+              </div>
+              <div class="mt-4 h-2.5 rounded-full bg-slate-200" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" aria-label="Viagem de férias">
+                <div class="h-full w-[30%] rounded-full bg-marca-600"></div>
+              </div>
+              <p class="valor mt-2 text-xs text-slate-500"><span class="font-semibold text-slate-900">R$ 2.400,00</span> de R$ 8.000,00</p>
+            </li>
+          </ul>
+        </section>
+
+        <p class="mt-6 text-center text-xs text-slate-400">Dados fictícios, usados apenas para demonstração da interface.</p>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
