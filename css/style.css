@@ -1,0 +1,134 @@
+/* =========================================================
+   Fintech - estilos próprios do projeto
+   O layout e a maior parte do visual usam classes do Tailwind
+   (css/tailwind.css). Este arquivo guarda o que é específico
+   da identidade visual e o que o Tailwind não cobre bem:
+   fonte, cores das categorias e os gráficos.
+   ========================================================= */
+
+/* ---------- Fonte Inter (arquivos locais, funciona offline) ---------- */
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-400.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-500.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-600.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-700.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Padrões da identidade visual ---------- */
+:root {
+  /* Cores das categorias de gasto (mesmas no gráfico e na legenda) */
+  --cat-moradia: #5a4bdb;
+  --cat-alimentacao: #0ea5e9;
+  --cat-transporte: #f97316;
+  --cat-lazer: #db2777;
+  --cat-saude: #14b8a6;
+
+  --sombra-cartao: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px rgb(15 23 42 / 0.05);
+}
+
+/* Valores em dinheiro: algarismos com a mesma largura, para alinhar */
+.valor {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Cartões brancos: mesma borda e sombra em toda a tela */
+.cartao {
+  box-shadow: var(--sombra-cartao);
+}
+
+/* Cartão de destaque do saldo: brilho decorativo no canto */
+.cartao-saldo {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.cartao-saldo::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 18rem;
+  height: 18rem;
+  right: -6rem;
+  top: -8rem;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(139 129 245 / 0.55), transparent 70%);
+}
+
+/* Menu no celular: rola na horizontal sem barra de rolagem aparente */
+.menu-rolagem {
+  scrollbar-width: none;
+}
+.menu-rolagem::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---------- Gráfico de rosca (gastos por categoria) ---------- */
+/* Fatias acumuladas: 55% | 23% | 11% | 7% | 4% = 100% */
+.grafico-rosca {
+  background: conic-gradient(
+    var(--cat-moradia) 0 55%,
+    var(--cat-alimentacao) 0 78%,
+    var(--cat-transporte) 0 89%,
+    var(--cat-lazer) 0 96%,
+    var(--cat-saude) 0 100%
+  );
+}
+
+.cat-moradia { background-color: var(--cat-moradia); }
+.cat-alimentacao { background-color: var(--cat-alimentacao); }
+.cat-transporte { background-color: var(--cat-transporte); }
+.cat-lazer { background-color: var(--cat-lazer); }
+.cat-saude { background-color: var(--cat-saude); }
+
+/* ---------- Gráfico de linha (evolução do saldo) ---------- */
+.grafico-linha .grade {
+  stroke: #e2e8f0;
+  stroke-width: 1;
+  stroke-dasharray: 4 6;
+}
+.grafico-linha .area {
+  fill: url(#preenchimento-saldo);
+}
+.grafico-linha .linha {
+  fill: none;
+  stroke: var(--color-marca-600, #5a4bdb);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.grafico-linha .ponto {
+  fill: #ffffff;
+  stroke: var(--color-marca-600, #5a4bdb);
+  stroke-width: 2.5;
+}
+.grafico-linha .ponto-atual {
+  fill: var(--color-marca-600, #5a4bdb);
+  stroke: #ffffff;
+  stroke-width: 3;
+}
+.grafico-linha .halo {
+  fill: rgb(90 75 219 / 0.18);
+}
